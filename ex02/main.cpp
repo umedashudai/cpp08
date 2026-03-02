@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/27 13:55:10 by shuu              #+#    #+#             */
-/*   Updated: 2026/02/27 17:16:17 by shuu             ###   ########.fr       */
+/*   Updated: 2026/03/02 15:06:25 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,15 +32,12 @@ int main() {
 
     MutantStack<int>::iterator it = mstack.begin();
     MutantStack<int>::iterator ite = mstack.end();
-
     ++it;
     --it;
-    std::cout << "it " << *it << std::endl;
     while (it != ite) {
-      std::cout << &(*it) << std::endl;
+      std::cout << *it << std::endl;
       ++it;
     }
-    std::cout << &(*it) << std::endl;
   }
   {
     std::cout << "------------------------------------------ " << std::endl;

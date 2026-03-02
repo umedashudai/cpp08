@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: shuu <shuu@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: sumedai <sumedai@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/15 14:03:46 by shuu              #+#    #+#             */
-/*   Updated: 2026/02/26 20:51:57 by shuu             ###   ########.fr       */
+/*   Updated: 2026/03/02 13:56:01 by sumedai          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,17 +73,20 @@ int main(){
 	}
 	{
 		std::cout << "\n\nOK case" << std::endl;
-		Span sp(1001);
+		Span sp(10001);
 		std::vector<int> vec;
 
-		for (size_t i = 0; i <= 1000; i++){
+		for (size_t i = 0; i <= 10000; i++){
 			vec.push_back(i);
 		}
-		sp.addNumbers(vec.begin(), vec.end());
-		std::cout << "shortestSpan: " << sp.shortestSpan() << std::endl;
-		std::cout << "longestSpan: " << sp.longestSpan() << std::endl;
-
-		
+		try {
+			sp.addNumbers(vec.begin(), vec.end());
+			std::cout << "shortestSpan: " << sp.shortestSpan() << std::endl;
+			std::cout << "longestSpan: " << sp.longestSpan() << std::endl;
+		}
+		catch (const std::exception& e) {
+			std::cout << e.what() << std::endl;
+		}
 	}
 	return 0;
 }
